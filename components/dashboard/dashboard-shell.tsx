@@ -39,7 +39,7 @@ export default function DashboardShell({ role, onRoleChange, children }: Props) 
             <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white/10 text-amber-400">
               <Home size={18} />
             </span>
-            {!slim && "Kos Hunter"}
+            {!slim && "KosKu"}
           </span>
           {mobile && (
             <button aria-label="Tutup menu" onClick={() => setMobileOpen(false)}><X size={20} /></button>

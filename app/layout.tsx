@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Kos Hunter — Cari & Kelola Kos Putri, Putra, dan Campur",
+  title: "KosKu — Cari & Kelola Kos Putri, Putra, dan Campur",
   description:
     "Platform pencarian dan pengelolaan kos putri, kos putra, dan kos campur yang transparan dan terstruktur.",
 };

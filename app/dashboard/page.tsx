@@ -778,7 +778,7 @@ export default function DashboardPage() {
 
       {/* ================= TESTIMONI ================= */}
       <section id="testimoni" className="mx-auto max-w-7xl scroll-mt-24 px-6 pt-24">
-        <SectionHeading title="Cerita pengguna Kos Hunter" />
+        <SectionHeading title="Cerita pengguna KosKu" />
         <div className="grid gap-6 md:grid-cols-3">
           {testimonials.map((t) => (
             <figure
@@ -857,7 +857,7 @@ export default function DashboardPage() {
               <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#14342b] text-[#e9a23b]">
                 <Icon d={ICONS.home} className="h-4 w-4" />
               </span>
-              <span className="font-semibold text-[#14342b]">Kos Hunter</span>
+              <span className="font-semibold text-[#14342b]">KosKu</span>
             </div>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-[#6b857c]">
               Platform pencarian dan pengelolaan kos yang sederhana dan transparan.
@@ -934,7 +934,7 @@ export default function DashboardPage() {
 
         <div className="border-t border-[#e5ece9]">
           <p className="mx-auto max-w-7xl px-6 py-6 text-center text-sm text-[#6b857c] sm:text-left">
-            © {new Date().getFullYear()} Kos Hunter. Semua hak dilindungi.
+            © {new Date().getFullYear()} KosKu. Semua hak dilindungi.
           </p>
         </div>
       </footer>

@@ -121,7 +121,7 @@ export default function Navbar() {
           </span>
           <span>
             <span className="block text-lg font-bold leading-none text-[#14342b]">
-              Kos Hunter
+              KosKu
             </span>
             {isLoggedIn && (
               <span className="mt-0.5 block text-[11px] font-medium uppercase tracking-wider text-[#5d7a71]">

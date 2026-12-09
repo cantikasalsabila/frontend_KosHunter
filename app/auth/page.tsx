@@ -205,7 +205,7 @@ function AuthPageContent() {
           <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#e9a23b] text-[#14342b]">
             <Icon d={ICONS.home} className="w-6 h-6" />
           </span>
-          <span className="text-xl font-bold tracking-tight">Kos Hunter</span>
+          <span className="text-xl font-bold tracking-tight">KosKu</span>
         </div>
 
         {/* Headline */}
@@ -230,7 +230,7 @@ function AuthPageContent() {
           </ul>
         </div>
 
-        <p className="relative text-sm text-white/45">© {new Date().getFullYear()} Kos Hunter. Semua hak dilindungi.</p>
+        <p className="relative text-sm text-white/45">© {new Date().getFullYear()} KosKu. Semua hak dilindungi.</p>
       </aside>
 
       {/* ================= PANEL KANAN (FORM) ================= */}
@@ -241,7 +241,7 @@ function AuthPageContent() {
             <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#14342b] text-[#e9a23b]">
               <Icon d={ICONS.home} className="w-5 h-5" />
             </span>
-            <span className="text-lg font-bold text-[#14342b]">Kos Hunter</span>
+            <span className="text-lg font-bold text-[#14342b]">KosKu</span>
           </div>
 
           <h2 className="text-[1.9rem] font-bold tracking-tight text-[#14342b]">
@@ -250,7 +250,7 @@ function AuthPageContent() {
           <p className="mt-2 text-[15px] text-[#5d7a71]">
             {mode === "login"
               ? "Masuk untuk mengelola kos atau booking Anda."
-              : "Daftar gratis dan mulai gunakan Kos Hunter dalam hitungan menit."}
+              : "Daftar gratis dan mulai gunakan KosKu dalam hitungan menit."}
           </p>
 
           {error && (
